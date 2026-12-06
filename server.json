@@ -1,0 +1,30 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Duckysuck/tukems-editor",
+  "title": "TukemsEditor",
+  "description": "Direct animated videos in the free Dinoctor app: scenes, cast, camera, voice, music, render.",
+  "websiteUrl": "https://github.com/Duckysuck/tukems-editor",
+  "repository": {
+    "url": "https://github.com/Duckysuck/tukems-editor",
+    "source": "github"
+  },
+  "version": "0.4.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "tukems-editor-mcp",
+      "version": "0.4.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "DINOCTOR_APP",
+          "description": "Full path to the Dinoctor app, only if it isn't installed in the usual place.",
+          "isRequired": false,
+          "isSecret": false
+        }
+      ]
+    }
+  ]
+}

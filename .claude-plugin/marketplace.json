@@ -1,0 +1,17 @@
+{
+  "name": "tukems-editor",
+  "owner": {
+    "name": "Duckysuck",
+    "url": "https://github.com/Duckysuck/tukems-editor"
+  },
+  "metadata": {
+    "description": "TukemsEditor: a Claude plugin that directs animated videos in the free Dinoctor app."
+  },
+  "plugins": [
+    {
+      "name": "tukems-editor",
+      "source": "./",
+      "description": "Direct animated videos in the free Dinoctor app: MCP server plus a directing skill."
+    }
+  ]
+}

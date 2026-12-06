@@ -1,0 +1,44 @@
+{
+  "name": "tukems-editor-mcp",
+  "version": "0.4.0",
+  "description": "MCP server for Dinoctor, the free animated-video app: let Claude, Cursor or any MCP client direct a video in the open app.",
+  "mcpName": "io.github.Duckysuck/tukems-editor",
+  "type": "module",
+  "bin": {
+    "tukems-editor-mcp": "src/server.mjs"
+  },
+  "main": "src/server.mjs",
+  "files": [
+    "src"
+  ],
+  "scripts": {
+    "start": "node src/server.mjs",
+    "test": "node test/list-tools.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^4.5.4"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "dinoctor",
+    "video",
+    "animation",
+    "claude",
+    "cursor"
+  ],
+  "homepage": "https://github.com/Duckysuck/tukems-editor",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Duckysuck/tukems-editor.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Duckysuck/tukems-editor/issues"
+  },
+  "license": "MIT",
+  "author": "Duckysuck"
+}

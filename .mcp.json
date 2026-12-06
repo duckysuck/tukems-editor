@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "tukems-editor": {
+      "command": "npx",
+      "args": ["-y", "tukems-editor-mcp"]
+    }
+  }
+}
